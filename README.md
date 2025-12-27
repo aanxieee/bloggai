@@ -80,5 +80,5 @@ Each node is implemented in `BlogNode` and invoked by `StateGraph` via `GraphBui
 - Unit tests for routing decisions and contract tests for the FastAPI endpoint.
 - Optional persistence/caching so repeated topics reuse prior drafts instead of re-querying the LLM.
 
-## Author Positioning -Connect woth me : [text](https://www.aanxiee.com/)
+## Author Positioning -Connect woth me : [Portfolio](https://www.aanxiee.com/)
 BlogGAI showcases the kind of explicit agent orchestration interviewers expect: a graph that keeps prompts, state, and routing visible; separate nodes that encode responsibilities; and a translation branch that is reachable only when needed. The project is concise yet contains enough moving parts (prompt engineering, state typing, conditional routing, FastAPI entry point, and Groq integration) to discuss how you would scale, test, and productionize a LangGraph workflow during a screening conversation.
